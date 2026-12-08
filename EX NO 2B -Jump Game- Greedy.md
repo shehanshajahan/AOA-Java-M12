@@ -1,6 +1,6 @@
 
 # EX 2B Jump Game using Greedy Algorithm.
-## DATE: 30/10/26
+## DATE: 30/10/2026
 ## AIM:
 To write a Java program to for given constraints.
 You are given an array of integers. Each number represents the maximum number of steps you can jump forward from that position.
