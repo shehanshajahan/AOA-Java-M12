@@ -42,7 +42,7 @@ Your goal is to maximize total profit while completing the maximum number of job
   
 
 ## Program:
-```
+```java
 /*
 Developed by: SHEHAN SHAJAHAN
 Register Number:  212223240154
