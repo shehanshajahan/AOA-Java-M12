@@ -28,7 +28,7 @@ If it is not possible to reach the end, return -1.
    
 
 ## Program:
-```
+```java
 /*
 Developed by: SHEHAN SHAJAHAN
 Register Number:  212223240154
